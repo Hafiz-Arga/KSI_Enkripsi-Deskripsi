@@ -1,0 +1,87 @@
+/* =========================================================
+   SecureMessage - styling tambahan di atas Bootstrap 5
+   Palet: biru tua, putih, abu-abu
+   ========================================================= */
+
+:root {
+    --sm-navy: #0b2545;
+    --sm-navy-2: #13315c;
+    --sm-blue: #1d4e89;
+    --sm-gray-bg: #f2f4f7;
+    --sm-gray-border: #dde2e8;
+}
+
+body {
+    background-color: var(--sm-gray-bg);
+    color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main { flex: 1; }
+
+/* Navbar & footer */
+.sm-navbar { background-color: var(--sm-navy); }
+.sm-navbar .nav-link.active { font-weight: 600; }
+.sm-footer { background-color: #fff; color: #6b7280; border-top: 1px solid var(--sm-gray-border); }
+
+/* Hero di halaman utama */
+.sm-hero {
+    background: linear-gradient(135deg, var(--sm-navy) 0%, var(--sm-blue) 100%);
+    color: #fff;
+}
+.sm-hero .lead { color: rgba(255, 255, 255, .85); }
+.sm-hero-icon { font-size: 9rem; color: rgba(255, 255, 255, .25); }
+.sm-badge { background-color: rgba(255, 255, 255, .15); font-weight: 500; }
+
+/* Card header */
+.sm-card-header {
+    background-color: var(--sm-navy-2);
+    color: #fff;
+    font-weight: 600;
+}
+.card { border-radius: .75rem; overflow: hidden; }
+
+/* Ikon bulat */
+.sm-icon-circle {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    background-color: #e6edf6;
+    color: var(--sm-blue);
+    font-size: 1.4rem;
+}
+
+/* Kotak spesifikasi */
+.sm-spec {
+    background-color: var(--sm-gray-bg);
+    border: 1px solid var(--sm-gray-border);
+    border-radius: .5rem;
+    padding: 1rem;
+}
+.sm-spec-value { font-size: 1.35rem; font-weight: 700; color: var(--sm-navy); }
+.sm-spec-label { font-size: .85rem; color: #6b7280; }
+
+/* Tombol utama */
+.btn-primary-dark {
+    background-color: var(--sm-navy);
+    border-color: var(--sm-navy);
+    color: #fff;
+}
+.btn-primary-dark:hover,
+.btn-primary-dark:focus {
+    background-color: var(--sm-blue);
+    border-color: var(--sm-blue);
+    color: #fff;
+}
+.text-primary-dark { color: var(--sm-blue); }
+
+/* Area hasil */
+.sm-output {
+    background-color: #f8fafc;
+    word-break: break-all;
+    font-size: .9rem;
+}
+
+.sm-terms dt { color: var(--sm-navy); }
